@@ -27,7 +27,7 @@
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=python,pandas,numpy,jupyter,sklearn,mysql,postgresql,git,github,react)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,pandas,numpy,jupyter,sklearn,mysql,postgresql,git,github,react,typescript,javascript,vscode,docker,linux)](https://skillicons.dev)
 
 </div>
 
@@ -45,11 +45,18 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ### Development & Design
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Design Systems](https://img.shields.io/badge/Design_Systems-7B61FF?style=for-the-badge&logo=figma&logoColor=white)
+
+### Tools & Environment
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
@@ -61,17 +68,9 @@
 | 📊 Data Visualization | Statistical plots, interactive dashboards, animated & geospatial storytelling |
 | 🤖 Machine Learning | End-to-end ML workflows: preparation → modelling → evaluation |
 | 🗄️ Databases | SQL querying and data handling |
-| 📱 App Development | React & React Native interfaces |
+| 📱 App Development | React & React Native interfaces with TypeScript / JavaScript |
 | 🎨 Design Systems | Consistent, reusable UI components and patterns |
-
----
-
-## 🚀 Featured Project
-
-### 📈 Advanced Data Visualization with Python
-End-to-end visualization lab: automated EDA with `missingno` & `ydata-profiling`, Seaborn statistical rigor, and interactive Plotly storytelling — box/violin distributions, animated scatter plots, heatmaps, faceting, choropleth maps, sunbursts and treemaps across Titanic, Olympic, Google Play and renewable-energy datasets.
-
-*Technologies: Python · Pandas · Seaborn · Plotly · missingno · ydata-profiling*
+| 🐳 Tools & Environment | VS Code · Docker · Linux · Git & GitHub workflows |
 
 ---
 
