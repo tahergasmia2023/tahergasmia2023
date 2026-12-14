@@ -14,7 +14,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Student passionate about **Artificial Intelligence and Data Science**
+- 🎓 **4th-year student** at [ESI Sidi Bel Abbès](https://www.linkedin.com/school/esisba/) (École Supérieure en Informatique de Sidi Bel Abbès), specializing in **Artificial Intelligence & Data Science**
 - 📊 I enjoy **exploratory data analysis** — understanding data quality, missingness patterns, distributions and correlations before modelling
 - 📈 I build **interactive visualizations** that make results easy to explore and explain (Seaborn & Plotly)
 - 🧠 Currently deepening my skills in **Machine Learning** and applied AI
